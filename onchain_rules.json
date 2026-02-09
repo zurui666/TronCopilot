@@ -1,0 +1,16 @@
+{
+  "interval_sec": 60,
+  "notify_on": ["increase", "decrease"],
+  "min_change_default": 0.01,
+  "state_path": "logs/onchain_state.json",
+  "addresses": [
+    {
+      "label": "nile-main",
+      "chain": "TRON",
+      "address": "${TRON_WALLET_ADDRESS}",
+      "tokens": ["TRX", "USDT"],
+      "thresholds": { "TRX": 5, "USDT": 1 },
+      "notify": { "broadcast": true }
+    }
+  ]
+}

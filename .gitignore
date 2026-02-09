@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+logs/
+.env
+.env.local
+.env.private
+.DS_Store
+node_modules/
